@@ -7,12 +7,16 @@ def calculate(a, b, op):
         return a * b
     if op == "/":
         return a / b if b != 0 else "You cannot divide by zero"
+    if op == "%":
+        return a % b if b != 0 else "You cannot divide by zero"
+    if op == "**":
+        return a ** b
     return "Incorrect Operator"
 
 while True:
     try:
         a = float(input("First number: "))
-        op = input("Operator (+ - * /): ")
+        op = input("Operator (+ - * / % **): ")
         b = float(input("Second number: "))
         print("Result:", calculate(a, b, op))
     except ValueError:
