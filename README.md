@@ -7,6 +7,7 @@ Small projects I built while learning Python.
 | # | Project | What I Learned |
 |---|---------|----------------|
 | 01 | [Calculator](01-calculator) | Functions, loops, error handling |
+| 02 | [Number Guessing Game](02-number-guessing) | Random module, loops, conditions |
 
 ## How to Run
 
