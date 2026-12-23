@@ -8,6 +8,7 @@ Small projects I built while learning Python.
 |---|---------|----------------|
 | 01 | [Calculator](01-calculator) | Functions, loops, error handling |
 | 02 | [Number Guessing Game](02-number-guessing) | Random module, loops, conditions |
+| 03 | [Even / Odd Checker](03-even-odd-checker) | Modulus operator, conditions, error handling |
 
 ## How to Run
 
