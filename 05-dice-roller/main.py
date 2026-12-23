@@ -1,7 +1,7 @@
 import random
 
 def roll_dice(sides=6):
-    return random.randit(1, sides)
+    return random.randint(1, sides)
 
 while True:
     try:
